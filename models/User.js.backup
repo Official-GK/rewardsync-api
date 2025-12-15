@@ -1,0 +1,360 @@
+const mongoose = require('mongoose');
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+export default BrandDetailModal;};  );    </AnimatePresence>      )}        </motion.div>          </motion.div>            </div>              </button>                Use {brandPoints.toLocaleString()} {getCurrencyName()} on Website →              >                style={{ background: getBrandColor() }}                onClick={handleUsePoints}                className="use-points-btn"              <button            <div className="brand-modal-footer">            {/* Sticky Bottom Action */}            </div>              )}                </div>                  )}                    </div>                      ))}                        </div>                          <span className="txn-amount">₹{txn.amount}</span>                          </div>                            <span className="txn-date">{formatDate(txn.createdAt)}</span>                            </p>                              +{txn.pointsAwarded} {getCurrencyName()}                            <p className="txn-description">                          <div className="txn-details">                          <div className="txn-icon">💰</div>                        <div key={txn._id} className="transaction-item">                      {transactions.map((txn) => (                    <div className="transactions-list">                  ) : (                    </div>                      <span>Start shopping to see your activity!</span>                      <p>📜 No transaction history</p>                    <div className="empty-state">                  {transactions.length === 0 ? (                <div className="history-tab">              ) : (                </div>                  )}                    </div>                      ))}                        </div>                          {coupon.title} - {coupon.code}                        <div key={coupon._id} className="expired-coupon">                      {expiredCoupons.map((coupon) => (                      <h4>Expired Coupons</h4>                    <div className="expired-section">                  {expiredCoupons.length > 0 && (                  )}                    </div>                      ))}                        </motion.div>                          </button>                            Redeem Now →                          >                            style={{ background: getBrandColor() }}                            onClick={() => handleRedeem(coupon.code)}                            className="redeem-btn"                          <button                          </div>                            <span className="coupon-code">{coupon.code}</span>                            <span className="code-label">Code:</span>                          <div className="coupon-code-section">                          <h3 className="coupon-title">{coupon.title}</h3>                          </div>                            </span>                              Expires: {formatDate(coupon.expiry)}                            <span className="coupon-expiry">                            </span>                              {coupon.brandName}                            <span className="coupon-brand-badge" style={{ background: getBrandColor() }}>                          <div className="coupon-header">                        >                          style={{ borderColor: getBrandColor() }}                          whileHover={{ scale: 1.02 }}                          className="coupon-ticket"                          key={coupon._id}                        <motion.div                      {activeCoupons.map((coupon) => (                    <div className="coupons-grid">                  ) : (                    </div>                      <span>Keep shopping to earn more rewards!</span>                      <p>🎟️ No active coupons available</p>                    <div className="empty-state">                  {activeCoupons.length === 0 ? (                <div className="coupons-tab">              ) : activeTab === 'coupons' ? (                <p className="loading-text">Loading...</p>              {loading ? (            <div className="brand-modal-content">            {/* Content */}            </div>              </button>                📜 History              >                onClick={() => setActiveTab('history')}                className={`tab-btn ${activeTab === 'history' ? 'active' : ''}`}              <button              </button>                🎟️ Coupons ({activeCoupons.length})              >                onClick={() => setActiveTab('coupons')}                className={`tab-btn ${activeTab === 'coupons' ? 'active' : ''}`}              <button            <div className="brand-modal-tabs">            {/* Tabs */}            </div>              <button className="modal-close-btn" onClick={onClose}>✕</button>              </div>                </div>                  </p>                    {brandPoints.toLocaleString()} {getCurrencyName()}                  <p className="brand-points-display">                  <h2 className="brand-modal-title">{getBrandName()}</h2>                <div>                </div>                  {getBrandIcon()}                <div className="brand-icon-large" style={{ background: getBrandColor() }}>              <div className="brand-modal-info">            <div className="brand-modal-header" style={{ borderColor: getBrandColor() }}>            {/* Header */}          >            onClick={(e) => e.stopPropagation()}            exit={{ scale: 0.9, opacity: 0 }}            animate={{ scale: 1, opacity: 1 }}            initial={{ scale: 0.9, opacity: 0 }}            className="brand-modal-container"          <motion.div        >          onClick={onClose}          exit={{ opacity: 0 }}          animate={{ opacity: 1 }}          initial={{ opacity: 0 }}          className="brand-modal-overlay"        <motion.div      {isOpen && (    <AnimatePresence>  return (  const expiredCoupons = coupons.filter(c => !c.isRedeemed && new Date(c.expiry) <= new Date());  const activeCoupons = coupons.filter(c => !c.isRedeemed && new Date(c.expiry) > new Date());  if (!isOpen) return null;  };    window.open(brandWebsites[brand.toLowerCase()] || '#', '_blank');        };      amazonpay: 'https://www.amazon.in/amazonpay',      nykaa: 'https://www.nykaa.com',      burgerking: 'https://www.burgerking.in',      mcdonalds: 'https://www.mcdonalds.co.in',      flipkart: 'https://www.flipkart.com',      starbucks: 'https://www.starbucks.in',    const brandWebsites = {  const handleUsePoints = () => {  };    window.open(brandWebsites[brand.toLowerCase()] || '#', '_blank');        };      amazonpay: 'https://www.amazon.in/amazonpay',      nykaa: 'https://www.nykaa.com',      burgerking: 'https://www.burgerking.in',      mcdonalds: 'https://www.mcdonalds.co.in',      flipkart: 'https://www.flipkart.com',      starbucks: 'https://www.starbucks.in',    const brandWebsites = {  const handleRedeem = (couponCode) => {  };    });      year: 'numeric'       day: 'numeric',       month: 'short',     return new Date(date).toLocaleDateString('en-US', {   const formatDate = (date) => {  };    return currencies[brand.toLowerCase()] || 'Points';    };      amazonpay: 'Cashback',      nykaa: 'Reward Points',      burgerking: 'Crowns',      mcdonalds: 'McPoints',      flipkart: 'SuperCoins',      starbucks: 'Stars',    const currencies = {  const getCurrencyName = () => {  };    return colors[brand.toLowerCase()] || '#8B7355';    };      amazonpay: '#FF9900',      nykaa: '#FC2779',      burgerking: '#D62300',      mcdonalds: '#FFC300',      flipkart: '#2874F0',      starbucks: '#00704A',    const colors = {  const getBrandColor = () => {  };    return names[brand.toLowerCase()] || brand;    };      amazonpay: 'Amazon Pay',      nykaa: 'Nykaa',      burgerking: 'Burger King',      mcdonalds: 'McDonald\'s',      flipkart: 'Flipkart',      starbucks: 'Starbucks',    const names = {  const getBrandName = () => {  };    return icons[brand.toLowerCase()] || '⭐';    };      amazonpay: '💳',      nykaa: '💄',      burgerking: '👑',      mcdonalds: '🍔',      flipkart: '🛍️',      starbucks: '☕',    const icons = {  const getBrandIcon = () => {  };    }      setLoading(false);    } finally {      console.error('Error fetching brand data:', error);    } catch (error) {      setTransactions(brandTransactions);        .slice(0, 10); // Last 10 transactions        .filter(t => t.brand.toLowerCase() === brand.toLowerCase())      const brandTransactions = transactionResponse.data.transactions      const transactionResponse = await axios.get(`http://localhost:5001/api/transactions/${userId}`);      // Fetch transactions for this brand      setCoupons(couponResponse.data.coupons || []);      const couponResponse = await axios.get(`http://localhost:5001/api/users/${userId}/coupons/${brand}`);      // Fetch coupons for this brand            setLoading(true);    try {  const fetchBrandData = async () => {  }, [isOpen, brand, userId]);    }      fetchBrandData();    if (isOpen && brand) {  useEffect(() => {  const [loading, setLoading] = useState(true);  const [transactions, setTransactions] = useState([]);  const [coupons, setCoupons] = useState([]);  const [activeTab, setActiveTab] = useState('coupons');const BrandDetailModal = ({ isOpen, onClose, brand, userId, brandPoints }) => {import './BrandDetailModal.css';import { motion, AnimatePresence } from 'framer-motion';const couponSchema = new mongoose.Schema({
+  brand: {
+    type: String,
+    required: true,
+  },
+  brandName: {
+    type: String,
+    required: true,
+  },
+  title: {
+    type: String,
+    required: true,
+  },
+  code: {
+    type: String,
+    required: true,
+  },
+  dateEarned: {
+    type: Date,
+    default: Date.now,
+  },
+  expiry: {
+    type: Date,
+    default: null,
+  },
+  isRedeemed: {
+    type: Boolean,
+    default: false,
+  },
+  redeemedAt: {
+    type: Date,
+    default: null,
+  },
+});
+
+const userSchema = new mongoose.Schema(
+  {
+    name: {
+      type: String,
+      required: true,
+      trim: true,
+    },
+    phone: {
+      type: String,
+      required: true,
+      unique: true,
+      trim: true,
+    },
+    email: {
+      type: String,
+      unique: true,
+      sparse: true,
+      lowercase: true,
+    },
+    wallet: {
+      type: Map,
+      of: Number,
+      default: {},
+      // Example: { "starbucks": 150, "flipkart": 500 }
+    },
+    coupons: [couponSchema],
+    globalXP: {
+      type: Number,
+      default: 0,
+    },
+    squadId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'Squad',
+      default: null,
+    },
+    achievements: [
+      {
+        name: String,
+        unlockedAt: Date,
+      },
+    ],
+  },
+  {
+    timestamps: true,
+  }
+);
+
+module.exports = mongoose.model('User', userSchema);
